@@ -2,6 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	</array>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -22,18 +26,69 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-8597025980213666~3797442452</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
-	  <!-- Do not change NSAllowsArbitraryLoads to true, or you will risk app rejection! -->
 		<key>NSAllowsArbitraryLoads</key>
 		<false/>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Medya özelliklerini desteklemek için müzik kütüphanesine erişim gereklidir.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Cihazlar arası bağlantı ve donanım özelliklerini desteklemek için Bluetooth erişimi gereklidir.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Takvim entegrasyonu ve hatırlatıcı özellikleri için takvim erişimi gereklidir.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Paylaşım ve etkileşim özelliklerini desteklemek için kişiler erişimi gereklidir.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Uygulama deneyimini geliştirmek için konum bilginize ihtiyaç duyuyoruz.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>Yakınınızdaki içerikleri ve hizmetleri sunabilmek için konum bilginize ihtiyaç duyuyoruz.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Uygulama içindeki sesli özelliklerin çalışabilmesi için mikrofon erişimi gereklidir.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Uygulama deneyimini analiz edebilmek için hareket verilerine erişim gereklidir.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Fotoğraf yükleme ve içerik paylaşımı için fotoğraf erişimi gereklidir.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Sesli komut ve konuşma tanıma özelliklerini desteklemek için gereklidir.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>InstrumentSans-Bold.ttf</string>
+		<string>InstrumentSans-BoldItalic.ttf</string>
+		<string>InstrumentSans-Italic.ttf</string>
+		<string>InstrumentSans-Medium.ttf</string>
+		<string>InstrumentSans-MediumItalic.ttf</string>
+		<string>InstrumentSans-Regular.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Italic.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Regular.ttf</string>
+		<string>Roboto-Bold.ttf</string>
+		<string>Roboto-BoldItalic.ttf</string>
+		<string>Roboto-Italic.ttf</string>
+		<string>Roboto-Light.ttf</string>
+		<string>Roboto-LightItalic.ttf</string>
+		<string>Roboto-Medium.ttf</string>
+		<string>Roboto-MediumItalic.ttf</string>
+		<string>Roboto-Regular.ttf</string>
+		<string>MaterialIcons.ttf</string>
+		<string>EvilIcons.ttf</string>
+		<string>AntDesign.ttf</string>
+		<string>Entypo.ttf</string>
+		<string>Feather.ttf</string>
+		<string>FontAwesome.ttf</string>
+		<string>FontAwesome5_Brands.ttf</string>
+		<string>FontAwesome5_Regular.ttf</string>
+		<string>FontAwesome5_Solid.ttf</string>
+		<string>Foundation.ttf</string>
+		<string>Ionicons.ttf</string>
+		<string>MaterialCommunityIcons.ttf</string>
+		<string>SimpleLineIcons.ttf</string>
+	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>

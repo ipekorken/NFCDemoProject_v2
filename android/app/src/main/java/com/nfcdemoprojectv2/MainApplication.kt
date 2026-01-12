@@ -1,4 +1,4 @@
-package com.nfcdemoprojectv2
+package com.nfcoding.tigonproject
 
 import android.app.Application
 import com.facebook.react.PackageList

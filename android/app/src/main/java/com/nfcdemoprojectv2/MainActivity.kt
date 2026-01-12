@@ -1,4 +1,4 @@
-package com.nfcdemoprojectv2
+package com.nfcoding.tigonproject
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
